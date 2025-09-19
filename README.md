@@ -1,4 +1,4 @@
-## What you would improve on the following component?
+## How would you simplify/refactor following component?
 
 ```tsx
 import React, { useState, useEffect, useMemo } from "react";
